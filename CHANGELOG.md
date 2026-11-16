@@ -23,6 +23,16 @@
 
 ## 2026年
 
+### 2026年11月16日
+
+- **[基本約款]** 第10版で新規アプモくんオンライン契約限定の優先関係を第3条第9項に追加。[第9版全文](./archive/v9_2026-11-14.md)を保存し、他の本文・既存契約・過去同意を維持。
+- **[アプモくん]** 利用約款及びオンライン申込個別条件を各第2版に改訂。2026年11月16日以降の新規申込・当社承諾又は別途の適用への明示合意に限定し、旧契約・旧同意を差し替えない。
+  - 共有AWS基盤を標準とし、専用AWSアカウントは個別合意による。メンバーズ有効期間中の標準初期・月額費用は0円、収集対象のお客様側AWS利用料及び個別作業は別。
+  - 顧客番号単位で全アプモくんテナント合算10GBとし、ペンジーくん自体の保存データ及び契約・同意・管理監査記録は除外。既存の標準保存期間1年間を維持し、容量のみを理由とする即時削除を行わない。
+  - 既存のペンジーくんとのAI共有枠を同一顧客・日本時間の暦月で月間5,000円(税別)相当と明確化。超過利用は事前通知・協議と明示合意による追加契約とし、自動課金せず、リアルタイム計測・到達時自動停止を保証しない。
+  - 共有基盤の終了時取扱いと参照を整合し、既存の保存期間・終了時条件及び個別条件がある場合の確認を維持。ペンジーくん等の他サービス原本は変更しない。
+  - 旧版全文: [利用約款第1版](./services/apmo-observability/archive/v1_2026-06-18.md)、[オンライン申込個別条件第1版](./services/apmo-observability/archive/apmo-online-signup-conditions-v1_2026-11-11.md)。詳細: [変更履歴](./services/apmo-observability/apmo-observability-history.md)。
+
 ### 2026年11月14日
 - **[AWS クラウド]** 新規オンライン契約条件第1版を制定。当社初期費用無料、統一割引なし、特別要件は別途契約。CloudSign正本の確認資料に基づき、料金・管理・終了条件、利用制限・保証金・責任上限・日本法及び大阪地裁の専属管轄を記載。原本の確認範囲は根拠対応表に記録。
   - 追加の実ユーザー回答から全4プラン受付、初期パスワードの本人限定Portal確認・初回変更必須、サポート初月無料・解約月非日割りを反映。初月はAWS作成JST月、翌月1日課金開始と具体化し、開始日前の終了は徴収しない。既存サポート約款第14条・第16条及びConsoleの月単位入力を照合し、既存契約は変更しない。
@@ -185,6 +195,7 @@
 
 - **アプモくん Observabilityダッシュボード**
   - 現行版: [services/apmo-observability/apmo-observability-terms.md](./services/apmo-observability/apmo-observability-terms.md)
+  - オンライン申込個別条件: [services/apmo-observability/apmo-online-signup-conditions.md](./services/apmo-observability/apmo-online-signup-conditions.md)
   - 変更履歴: [services/apmo-observability/apmo-observability-history.md](./services/apmo-observability/apmo-observability-history.md)
 
 - **ペンジーくん AIエージェントフレームワーク**
@@ -197,5 +208,5 @@
 
 ---
 
-**最終更新日**: 2026年11月14日
+**最終更新日**: 2026年11月16日
 **管理者**: 株式会社オノコム
